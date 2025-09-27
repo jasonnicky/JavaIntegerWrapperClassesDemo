@@ -1,0 +1,16 @@
+package javawrapperclassdemo;
+
+public class JavaWrapperClassDemo 
+{
+    public static void main(String[] args) 
+    {
+        // TODO code application logic here
+        int m1 = 15; // primitive int var
+        Integer m2 = Integer.valueOf("123"); // value of primitive var assigned to an obj
+        Integer m3 = Integer.valueOf("101010",2); // giving radix as 2 means, it's binary system
+        Integer m4 = Integer.decode("0xA7"); // it converts different num sys to int
+         
+        //System.out.println(Integer.reverseBytes(128) == Integer.MIN_VALUE);
+        System.out.println(Integer.toBinaryString(40));
+    }
+}
